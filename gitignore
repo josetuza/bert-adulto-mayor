@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+# Datos con información de personas: no subir al repositorio público
+data/*.xlsx
+*.xlsx
